@@ -7,5 +7,8 @@ test_cases:
     VSS: 31
   response: 7E803410D1F
 - expected_values:
+    VSS: 50
+  response: 7E803410D32
+- expected_values:
     VSS: 77
   response: 7E803410D4D
